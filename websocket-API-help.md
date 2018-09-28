@@ -1,0 +1,1 @@
+also make trading bots, drop me a letter on alexander.borsch.mobile@gmail.com
